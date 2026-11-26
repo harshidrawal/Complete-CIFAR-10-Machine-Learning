@@ -1,0 +1,4 @@
+Pair,Confusion_Count,Pair_SVM_Accuracy,Support_Vector_Count,Mean_Nearest_Boundary_Distance
+cat vs dog,225,59.85,929,0.0018382940351116192
+automobile vs truck,185,71.05,814,0.0018822561338934993
+bird vs deer,158,65.9,882,0.0018887657689728894

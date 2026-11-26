@@ -1,0 +1,4 @@
+Metric,Score
+Adjusted Rand Index (ARI),0.047159880243545976
+Normalized Mutual Information (NMI),0.09831438762701655
+Purity,0.23

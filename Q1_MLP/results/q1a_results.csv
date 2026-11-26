@@ -1,0 +1,3 @@
+Model,Parameters,Test Accuracy
+MLP,3676682,46.31
+CNN,3525002,72.08

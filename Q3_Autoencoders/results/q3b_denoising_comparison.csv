@@ -1,0 +1,5 @@
+Condition,Classification_Accuracy,Reconstruction_MSE
+Clean,54.51,0.0
+Noisy,27.28,0.033298160779476164
+Clean_AE_Reconstruction,37.23,0.010966827023029327
+Denoising_AE_Reconstruction,35.94,0.010682209949195385
